@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.jlabstudio.gongsubaksa",
+        "sha256_cert_fingerprints": ["BD:40:C6:0F:96:E7:CC:28:34:F6:4C:FE:57:A9:20:FC:54:EF:FB:87:95:F7:93:6F:65:E3:B0:0A:47:EA:9E:A5"]
+      }
+    }]
